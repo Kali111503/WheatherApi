@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Button Click Counter</title>
+</head>
+
+<body>
+
+    <button id="btn">Click Me</button>
+
+    <p id="result">Clicked : 0 Times</p>
+
+    <script>
+
+        let count = 0;
+
+        document.getElementById("btn").addEventListener("click", function() {
+
+            count++;
+
+            document.getElementById("result").innerText =
+                "Clicked : " + count + " Times";
+
+        });
+
+    </script>
+
+</body>
+</html>
+

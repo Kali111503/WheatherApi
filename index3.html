@@ -1,0 +1,28 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Position Tracker</title>
+</head>
+
+<body>
+
+    <button id="btn">Click Me</button>
+
+    <p id="result"></p>
+
+    <script>
+
+        document.getElementById("btn").addEventListener("click", function(e) {
+
+            document.getElementById("result").innerText =
+                "Mouse X : " + e.clientX +
+                "\nMouse Y : " + e.clientY;
+
+        });
+
+    </script>
+
+</body>
+</html>
+```

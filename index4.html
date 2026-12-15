@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ButtonInformation</title>
+</head>
+<body>
+    
+   <button id = "btnSave" name = "save">Save </button>
+
+   <p id = " result"> Button Id:  Button Name : Button Text: </p>
+
+   <script>
+    document.getElementById("btnSave").addEventListner("click",function()
+    {
+
+        let button = e.target;
+
+     document.getElementById("para").innerText =
+        " Button Id:"+button.id + "/n" +
+        " Button Name:"+button.name + "/n"+
+        "Button Text:"+button.innerText + "/n";
+
+    });
+    
+   </script>
+</body>
+</html>
